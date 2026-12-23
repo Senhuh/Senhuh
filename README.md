@@ -1,33 +1,10 @@
-# Hey, I'm Kristian
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 543px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 900px)" srcset="./assets/grid-mobile-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/grid-still.webp">
+  <source media="(max-width: 543px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/grid-mobile.svg">
+  <img src="./assets/grid.svg" width="100%" alt="Hey, I'm Kristian, beside manga panels of an anime girl's eyes and her hand holding a pen. Sukoshi: an Android app that works out why you picked up your phone, with no internet permission. ARIA: a locally hosted assistant connected to Discord, n8n, Supabase and local models. Creative Pursuits: a Unity mobile project with authentication, leaderboards, purchases and backend integration. ReddiMood: reads the mood of a Reddit post and guesses if AI wrote it. I work with Python, TypeScript, C#, Java, React, Vite, Tailwind CSS, Supabase, AWS, Cloudflare, Unity, ESP32, Arduino, Raspberry Pi, Docker, Linux and n8n. Motto: the limit of talent is your body.">
+</picture>
 
-I build web apps, automation tools, game systems, and whatever else seems fun to mess with.
+I build web apps, automation tools, game systems, and whatever else seems fun to mess with. Lately that means AI tools, ESP32 projects, IoT and homelabbing.
 
-Lately, that includes AI tools, ESP32 projects, IoT, homelabbing, and small systems that probably started as a random idea.
-
-## What I work with
-
-[![My Skills](https://skillicons.dev/icons?i=py,ts,react,vite,tailwind,unity,cs,supabase,aws,cloudflare,arduino,raspberrypi,docker,linux)](https://skillicons.dev)
-
-## Things I do
-
-- Full-stack web development
-- AI assistants and automation workflows
-- Unity development
-- ESP32 and IoT projects
-- Homelabbing and self-hosted tools
-- Computer vision and applied AI
-
-## Current projects
-
-**LunaStellar**  
-My main space for projects, experiments, and things I decide to build.
-
-**ARIA**  
-A locally hosted assistant connected to Discord, n8n, Supabase, and local models.
-
-**Creative Pursuits**  
-A Unity mobile project with authentication, leaderboards, purchases, and backend integration.
-
-[luna-stellar.com](https://luna-stellar.com)
-
-> The limit of talent is your body.
+Read the code: [Sukoshi](https://github.com/Senhuh/Sukoshi) (Android, plain Java) and [ReddiMood](https://github.com/Senhuh/Reddimood) (Flask, React, scikit-learn).
