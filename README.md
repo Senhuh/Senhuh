@@ -7,4 +7,4 @@
 
 I build web apps, automation tools, game systems, and whatever else seems fun to mess with. Lately that means AI tools, ESP32 projects, IoT and homelabbing.
 
-Read the code: [Sukoshi](https://github.com/Senhuh/Sukoshi) (Android, plain Java), [WattPeso](https://github.com/Senhuh/WattPeso) (C#, .NET, SQLite) and [ReddiMood](https://github.com/Senhuh/Reddimood) (Flask, React, scikit-learn).
+Read the code: [Sukoshi](https://github.com/Senhuh/Sukoshi) (Android, plain Java) and [WattPeso](https://github.com/Senhuh/WattPeso) (C#, .NET, SQLite).
